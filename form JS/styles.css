@@ -1,0 +1,83 @@
+*{
+    box-sizing: border-box;
+    overflow: hidden;
+}
+body{
+    background: linear-gradient(135deg, #01312a 0%, #000000 100%);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fffcee;
+}
+/*FORM*/
+form{
+border-radius: 20px;
+  background: rgba(0, 27, 19, 0.37);
+  box-shadow: -3px -5px 15px 7px rgba(32, 82, 71, 0.25);
+    color: #fffcee;
+    width: 45rem;
+    font-size: 1.5rem;
+    font-family: 'Fredoka', 'Times New Roman', Times, serif;
+    padding: 3rem;
+    margin: 2rem;
+    
+}
+form:hover{
+      box-shadow: -3px -5px 15px 7px rgba(147, 230, 213, 0.4);
+      width: 46rem;
+}
+
+input:not(#radio){
+    width: 90%;
+}
+
+div{
+    font-size: 1.5rem;
+    font-family: 'Fredoka', 'Times New Roman', Times, serif;
+    background: #0c3a30;
+    text-align: center;
+    width: 70%;
+    box-shadow: 8px 6px 16px -2px rgba(255, 193, 22, 0.25);
+    margin: 0.8rem;
+    border-radius: 8px;
+}
+
+textarea {
+    width: 100%;
+    border-radius: 5px;
+    background: #0c3a30;
+    height: 5rem;
+    border: 0;
+    margin: 1.5rem, 0, 1.5rem, 0;
+}
+#label{
+    width: 90%;
+    display: block;
+}
+legend{
+    text-align: left;
+}
+#submit{
+    background: 0;
+    border: 3px solid #E78006;
+    width: 10rem;
+    border-radius: 45px;
+    color: #fffcee;
+    margin: auto;
+    display: block;
+    height: 4rem;
+    font-size: 2rem;
+    font-family: 'Fredoka', 'Times New Roman', Times, serif;
+    text-align: center;
+}
+#submit:hover{
+  background: linear-gradient(-45deg,#c4990c 0%, rgba(23,20,3,0.61) 100%);
+  box-shadow: 8px 6px 16px -2px rgba(254,217,118,0.25);
+  border: 0;
+}
+
+
+
+
